@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "assessment": {
+    "sufficiency": "ambiguous",
+    "impact": "high",
+    "unresolved": "Fictional teaching case: should the surface feel like printed paper or luminous translucent panels?",
+    "evidence": "User-supplied verbal description lacks inspectable material evidence; no real image has been inspected."
+  },
+  "image_access": "unavailable",
+  "candidates": [],
+  "confirmation": null
+}

@@ -1,0 +1,30 @@
+{
+  "purpose": "Fictional ceramics exhibition / 虚构陶瓷展览",
+  "audience": "Exhibition visitors / 参观者",
+  "references": [
+    {
+      "file": "your-authorized-reference.png",
+      "focus": "composition and side-light / 构图与侧光",
+      "rights": "Describe your permission / 说明使用权限"
+    }
+  ],
+  "content": "Three fictional works and notes / 三个虚构作品及笔记",
+  "required_actions": [
+    "select a work / 选择作品",
+    "read/close details / 打开关闭详情"
+  ],
+  "preserve": [],
+  "avoid": [
+    "copying protected branding / 复制受保护品牌"
+  ],
+  "target_screens": [
+    "desktop / 桌面",
+    "narrow / 窄屏"
+  ],
+  "runtime": "existing project conventions, otherwise static / 沿用项目，否则静态",
+  "delivery": "local preview only / 仅本地预览",
+  "publication_authorized": false,
+  "unknowns": [
+    "exact lighting parameters / 精确光照参数"
+  ]
+}

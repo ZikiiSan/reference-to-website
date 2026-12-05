@@ -1,0 +1,69 @@
+{
+  "status": "desktop-output-diagnostic-not-reference-fidelity-or-new-build",
+  "cases": [
+    {
+      "id": "A",
+      "url": "https://deconstruction-photography.pages.dev/",
+      "observation_source": "docs/audit-four-sites.md",
+      "reference_fit": "unknown",
+      "new_v3_build": false,
+      "axes": {
+        "architecture": "portfolio-sequence",
+        "entry": "thin-header-large-title-single-object",
+        "navigation": "section-navigation",
+        "reading_path": "vertical-sections",
+        "image_text": "display-object-with-technical-labels",
+        "space": "wide-margins",
+        "motion": "slice-reassembly"
+      }
+    },
+    {
+      "id": "B",
+      "url": "https://parallax-photographic-archive.pages.dev/",
+      "observation_source": "docs/audit-four-sites.md",
+      "reference_fit": "unknown",
+      "new_v3_build": false,
+      "axes": {
+        "architecture": "portfolio-sequence",
+        "entry": "thin-header-large-title-single-object",
+        "navigation": "section-navigation",
+        "reading_path": "vertical-sections",
+        "image_text": "display-object-with-technical-labels",
+        "space": "wide-margins",
+        "motion": "featured-carousel"
+      }
+    },
+    {
+      "id": "C",
+      "url": "https://motion-graph-studies.pages.dev/",
+      "observation_source": "docs/audit-four-sites.md",
+      "reference_fit": "unknown",
+      "new_v3_build": false,
+      "axes": {
+        "architecture": "study-playground-sequence",
+        "entry": "thin-header-large-title-single-object",
+        "navigation": "section-navigation",
+        "reading_path": "vertical-sections",
+        "image_text": "display-object-with-technical-labels",
+        "space": "wide-margins",
+        "motion": "parameter-driven-geometry"
+      }
+    },
+    {
+      "id": "D",
+      "url": "https://horizon-arc.pages.dev/",
+      "observation_source": "docs/audit-four-sites.md",
+      "reference_fit": "unknown",
+      "new_v3_build": false,
+      "axes": {
+        "architecture": "mission-chapter-sequence",
+        "entry": "thin-header-large-title-single-object",
+        "navigation": "section-navigation",
+        "reading_path": "vertical-sections",
+        "image_text": "display-object-with-technical-labels",
+        "space": "wide-margins",
+        "motion": "tabs-slider-accordion-static-models"
+      }
+    }
+  ]
+}

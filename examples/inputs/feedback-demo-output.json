@@ -1,0 +1,47 @@
+{
+  "fixture": "fictional; no real user feedback or website edits",
+  "results": [
+    {
+      "command": "init",
+      "revision": 0,
+      "constraints": {},
+      "status": "pass"
+    },
+    {
+      "command": "propose",
+      "revision": null,
+      "constraints": null,
+      "status": "pass"
+    },
+    {
+      "command": "apply",
+      "revision": 1,
+      "constraints": {
+        "architecture": "For this project, use a continuous sequence of works instead of an equal-weight card index.",
+        "navigation": "Retain direct work access through a compact index beside the sequence."
+      },
+      "status": "pass"
+    },
+    {
+      "command": "show",
+      "revision": 1,
+      "constraints": {
+        "architecture": "For this project, use a continuous sequence of works instead of an equal-weight card index.",
+        "navigation": "Retain direct work access through a compact index beside the sequence."
+      },
+      "status": "pass"
+    },
+    {
+      "command": "rollback",
+      "revision": 2,
+      "constraints": {},
+      "status": "pass"
+    },
+    {
+      "command": "validate",
+      "revision": 2,
+      "constraints": {},
+      "status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "fictional-feedback-demo",
+  "source": {
+    "kind": "user_explicit",
+    "locator": "fictional-demo:user-turn-2 (teaching fixture; not real user feedback)"
+  },
+  "feedback": "不要把作品都排成卡片；我想先看到一条连贯的观看路径。",
+  "changes": [
+    {
+      "dimension": "architecture",
+      "constraint": "For this project, use a continuous sequence of works instead of an equal-weight card index.",
+      "evidence": "Fictional feedback asks for a continuous viewing path."
+    },
+    {
+      "dimension": "navigation",
+      "constraint": "Retain direct work access through a compact index beside the sequence.",
+      "evidence": "Proposed bounded adaptation; must be reviewed against the user task."
+    }
+  ],
+  "checks": [
+    "All works remain directly reachable by keyboard.",
+    "Phone reading order follows the approved sequence.",
+    "Browser inspection confirms the main structure is not an equal-weight card grid."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "package_version": "3.1.0",
+  "date": "2026-10-12",
+  "baseline": "reference-to-website-GitHub发布包.zip, supplied Library version 2",
+  "baseline_sha256": "2a1b36bb74d1eb2199bc3d9e2c2bb588cb824749f7aa2f0f0ae80fa90e33baf4",
+  "changes": [
+    "High-impact reference-insufficiency image research and explicit confirmation gate",
+    "2–3 credited supplementary visual directions; no silent selection or timeout approval",
+    "Independent-work continuation and image-access-failure clarification path",
+    "12 new executable gate regressions and bilingual migration guide"
+  ],
+  "unchanged": [
+    "historical example sites",
+    "historical execution records",
+    "existing license and asset rights"
+  ],
+  "not_performed": [
+    "automatic installation",
+    "GitHub push",
+    "live-site modification",
+    "global learning promotion"
+  ],
+  "validation": "docs/validation-v3.1.md",
+  "previous_package_version": "3.0.0",
+  "frozen_core_manifest_sha256": "d67bc35c206a7ccb7ba5778b21434acdacdee2e9be50d53cc372614e93eb798a"
+}

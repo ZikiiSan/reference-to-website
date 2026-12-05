@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "created_utc": "2026-10-12T18:06:40.939456+00:00",
+  "files": {
+    "SKILL.md": "e1c8d24c8dd294f18acdab1cea8950cedafe68e1bb4c032c5686dd9156861730",
+    "references/art-principles.md": "fb63472bc4492a0af4390002486d67ba482bf7e7f4f586bb6aaaafa573750da7",
+    "references/design-translation.md": "7985c1e7d36dec165f07d177c0c8698d4d60429a9a7af28f5234232cd0ba1ddd",
+    "references/evaluation.md": "946cf70b4631cb94f6173ae95546ce01b32d593450861406331b9154d75268c8",
+    "references/experiments.md": "7f0714e3e8ef5a877288c6fd7aa690cb50a8ceafb0782bc3c30f27ad143edd5d",
+    "references/feedback.md": "e065b07d56c4fc0142904741024f099b5747b03575bcd6ddc15195662577062e",
+    "references/feedback.schema.json": "a88f0d42dd5bd4d268f0792ba644374f3f660f01c03c29f2ed11c56c7cf8eb55",
+    "references/records.md": "51dd326502bdeb5a62248be8f98f27b0ca20f4cfd6c9c04926742d76489ffcb6",
+    "references/reference-sufficiency.md": "e0f2af95c69bef210c5a08e5e1fc6f89e308c69f5aa7a806c7d9656a254659d7",
+    "references/workflow.md": "7221f17c311556578f16a030d8b4bf7190ca5c8a1674fc63462c3f2592fc44f4",
+    "scripts/design_check.py": "361f8f34968d686626a12e7a25035868da1818433f554872852481a307eda6ec",
+    "scripts/experiment.py": "a1e9d5bed787a901d814d89c0ae0758ee6acb12b0a26084972854fd979e4b925",
+    "scripts/feedback.py": "58fcbcdd8414fd35208142a28915bab832417e7831351d09d32ca4f139132238",
+    "scripts/reference_gate.py": "29a6cf089417e0b39902d31709996a76707a322982335122bd4918c9c2d879ee"
+  }
+}

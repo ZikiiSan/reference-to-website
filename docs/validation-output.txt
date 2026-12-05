@@ -1,0 +1,24 @@
+test_four_site_diagnostic_preserves_shared_and_distinct_axes (test_feedback.DesignTests.test_four_site_diagnostic_preserves_shared_and_distinct_axes) ... ok
+test_structural_candidates_and_cosmetic_duplicates (test_feedback.DesignTests.test_structural_candidates_and_cosmetic_duplicates) ... ok
+test_current_state_cannot_change_without_revision (test_feedback.FeedbackTests.test_current_state_cannot_change_without_revision) ... ok
+test_duplicate_dimension_and_path_boundary (test_feedback.FeedbackTests.test_duplicate_dimension_and_path_boundary) ... ok
+test_injection_is_inert_and_skill_is_unchanged (test_feedback.FeedbackTests.test_injection_is_inert_and_skill_is_unchanged) ... ok
+test_invalid_source_project_and_arbitrary_target (test_feedback.FeedbackTests.test_invalid_source_project_and_arbitrary_target) ... ok
+test_record_and_snapshot_tamper (test_feedback.FeedbackTests.test_record_and_snapshot_tamper) ... ok
+test_revision_reload_rollback_and_stale_patch (test_feedback.FeedbackTests.test_revision_reload_rollback_and_stale_patch) ... ok
+test_symlink_and_reinit_refused (test_feedback.FeedbackTests.test_symlink_and_reinit_refused) ... ok
+test_actual_prompt_records_and_short_new_input (test_package.PublicPackageTests.test_actual_prompt_records_and_short_new_input) ... ok
+test_bilingual_navigation (test_package.PublicPackageTests.test_bilingual_navigation) ... ok
+test_case_history_links_and_reference_mapping (test_package.PublicPackageTests.test_case_history_links_and_reference_mapping) ... ok
+test_local_markdown_links (test_package.PublicPackageTests.test_local_markdown_links) ... ok
+test_skill_manifest (test_package.PublicPackageTests.test_skill_manifest) ... ok
+test_static_site_assets_and_fragments (test_package.PublicPackageTests.test_static_site_assets_and_fragments) ... ok
+test_chinese_capture_and_tamper_detection (test_package.RecordHelperTests.test_chinese_capture_and_tamper_detection) ... ok
+test_freeze_rejects_empty_nested_and_symlink (test_package.RecordHelperTests.test_freeze_rejects_empty_nested_and_symlink) ... ok
+test_freeze_verify_and_drift (test_package.RecordHelperTests.test_freeze_verify_and_drift) ... ok
+test_ledger_rejects_path_escape (test_package.RecordHelperTests.test_ledger_rejects_path_escape) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.504s
+
+OK

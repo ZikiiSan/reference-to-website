@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "candidates": [
+    {
+      "id": "A",
+      "evidence": [
+        "ASSUMPTION-DEMO: fictional candidate exercise; no actual reference observed"
+      ],
+      "axes": {
+        "architecture": "continuous sequence",
+        "entry": "work at first screen",
+        "navigation": "compact index",
+        "reading_path": "authored serial",
+        "image_text": "full artwork interleaved text",
+        "space": "variable pauses",
+        "motion": "user advances"
+      },
+      "risk": "Requires review against actual content, reference and mobile usability.",
+      "check": "Inspect layout and keyboard access in a browser; not yet tested."
+    },
+    {
+      "id": "B",
+      "evidence": [
+        "ASSUMPTION-DEMO: fictional candidate exercise; no actual reference observed"
+      ],
+      "axes": {
+        "architecture": "spatial field",
+        "entry": "overview constellation",
+        "navigation": "select object",
+        "reading_path": "nonlinear discovery",
+        "image_text": "labels beside objects",
+        "space": "clusters and voids",
+        "motion": "user pans with static fallback"
+      },
+      "risk": "Requires review against actual content, reference and mobile usability.",
+      "check": "Inspect layout and keyboard access in a browser; not yet tested."
+    },
+    {
+      "id": "C",
+      "evidence": [
+        "ASSUMPTION-DEMO: fictional candidate exercise; no actual reference observed"
+      ],
+      "axes": {
+        "architecture": "comparative workspace",
+        "entry": "two contrasting works",
+        "navigation": "compare selector",
+        "reading_path": "paired comparison",
+        "image_text": "parallel text and image",
+        "space": "balanced simultaneous panels",
+        "motion": "direct replace no scroll trigger"
+      },
+      "risk": "Requires review against actual content, reference and mobile usability.",
+      "check": "Inspect layout and keyboard access in a browser; not yet tested."
+    }
+  ]
+}

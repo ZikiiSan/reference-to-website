@@ -1,0 +1,10 @@
+# Frozen-method and blind evaluation
+
+1. Freeze the method, skill, evaluation rubric and actual instructions to be supplied to builders. Hash and preserve an immutable snapshot outside the editable source directory. Record what the author already saw; a freeze prevents later edits, not prior contamination.
+2. Give each builder only the frozen method, raw assigned references, user brief, permitted environment and actual task prompt. Do not provide preferred visual answers or discoveries from another builder. Isolation is procedural: document unavoidable shared model, tools or human involvement.
+3. Preserve raw inputs, exact task prompts, tool/action receipts, actual outputs and source hashes. Hash final source/assets; a mutable URL is not a version identifier. Also capture rendered states because source hashes do not prove identical external fonts, assets or runtime behavior.
+4. Have an independent reviewer compare declared criteria with actual artifacts. Keep functional, accessibility, reference, motion and performance results separate from designer preference. Record baseline comparison, clarification count, repair iterations and known limitations. No invented scalar “taste” score.
+5. A blinded reconstruction should have enough information to reproduce critical relationships without access to earlier implementation answers. Missing light/material constants are a specification failure, not evidence the taste is impossible to communicate.
+6. Keep case-specific findings in experiment records, outside the generic frozen skill. When a test exposes a generalizable defect, create a new method version and retest; never edit v0 silently or claim v0 had the fix.
+
+The helper detects content drift, not tampering by a trusted writer or the truth of a log. A recorded prompt hash proves which bytes were saved, not that those bytes were sent. Preserve tool receipts for that claim. Never backfill lost prompts as original; mark them unavailable and keep any later reconstruction explicitly separate.
